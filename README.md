@@ -29,7 +29,7 @@
 
 ### 📄 Publications & Ongoing Research
 - **Selected Publication:** *CyberTwin: A Security-Centric Digital Twin for Smart Homes* (First Author) — Presented at CCTS 2026 (Dec 2026); accepted for publication in Springer's *Proceedings in Technology Transfer*.
-- **Ongoing Research:** Systematic Literature Review (SLR) on Zero Trust Architecture (ZTA) governance in Cloud-Edge-IoT networks.
+
 
 ---
 
