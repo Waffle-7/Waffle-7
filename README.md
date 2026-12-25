@@ -17,6 +17,7 @@
 
 | Project | Domain | Key Highlights |
 | :--- | :--- | :--- |
+| **CyberTwin** | Cyber-Physical & IoT Security | Security-centric smart-home Digital Twin featuring a 3D React/Three.js dashboard, MQTT/FastAPI pipeline, two-layer ML anomaly detection (`Isolation Forest` & `Random Forest` with `SMOTE`), `SHA-256` hash-chained forensic logging, and Saudi PDPL consent controls. |
 | **Baseer (Quishing Guard)** | Threat Detection & AI | Multi-stage QR-code phishing detection platform combining redirect resolution, Playwright sandboxing, VirusTotal v3, and Arabic LLM explanations (`92.59%` accuracy). |
 | **Digital Signature Certificate Verification** | Applied Cryptography | Offline academic certificate issuance and verification binding `SHA-256` textual hashes and `pHash` layout fingerprints via `AES-256-GCM` and `RSA-PSS`. |
 | **Healthcare Cybersecurity Governance & BC/DR** | Governance & Risk | Enterprise cybersecurity program, integrated cyber-physical Incident Response (`I-CSIRT`), and tiered `BC/DR` plan aligned with **NCA-ECC** and **NIST CSF**. |
