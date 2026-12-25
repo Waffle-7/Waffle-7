@@ -17,13 +17,13 @@
 
 | Project | Domain | Key Highlights |
 | :--- | :--- | :--- |
-| **CyberTwin** | Cyber-Physical & IoT Security | Security-centric smart-home Digital Twin featuring a 3D React/Three.js dashboard, MQTT/FastAPI pipeline, two-layer ML anomaly detection (`Isolation Forest` & `Random Forest` with `SMOTE`), `SHA-256` hash-chained forensic logging, and Saudi PDPL consent controls. |
-| **Baseer (Quishing Guard)** | Threat Detection & AI | Multi-stage QR-code phishing detection platform combining redirect resolution, Playwright sandboxing, VirusTotal v3, and Arabic LLM explanations (`92.59%` accuracy). |
-| **Digital Signature Certificate Verification** | Applied Cryptography | Offline academic certificate issuance and verification binding `SHA-256` textual hashes and `pHash` layout fingerprints via `AES-256-GCM` and `RSA-PSS`. |
-| **Healthcare Cybersecurity Governance & BC/DR** | Governance & Risk | Enterprise cybersecurity program, integrated cyber-physical Incident Response (`I-CSIRT`), and tiered `BC/DR` plan aligned with **NCA-ECC** and **NIST CSF**. |
-| **IoT Security Review** | IoT & AI Security | Systematic review of AI-driven security solutions and defense mechanisms for Internet of Things (IoT) operating systems. |
-| **Exploit Development Toolkit** | Systems Security | Technical demonstrations of stack overflow, heap overflow, and format string vulnerabilities alongside defensive mitigation strategies. |
-| **Threat Modeling Project** | Security Architecture | Structured privacy and security threat analysis applying LINDDUN and STRIDE methodologies. |
+| **[CyberTwin](https://github.com/Waffle-7/CyberTwin)** | Cyber-Physical & IoT Security | Security-centric smart-home Digital Twin featuring a 3D React/Three.js dashboard, MQTT/FastAPI pipeline, two-layer ML anomaly detection (`Isolation Forest` & `Random Forest` with `SMOTE`), `SHA-256` hash-chained forensic logging, and Saudi PDPL consent controls. |
+| **[Baseer (Quishing Guard)](https://github.com/Waffle-7/Baseer-Quishing-Guard)** | Threat Detection & AI | Multi-stage QR-code phishing detection platform combining redirect resolution, Playwright sandboxing, VirusTotal v3, and Arabic LLM explanations (`92.59%` accuracy). |
+| **[Digital Signature Certificate Verification](https://github.com/Waffle-7/Digital-Signature-Certificate-Verification)** | Applied Cryptography | Offline academic certificate issuance and verification binding `SHA-256` textual hashes and `pHash` layout fingerprints via `AES-256-GCM` and `RSA-PSS`. |
+| **[Healthcare Cybersecurity Governance & BC/DR](https://github.com/Waffle-7/Healthcare-Cybersecurity-Governance-BCDR)** | Governance & Risk | Enterprise cybersecurity program, integrated cyber-physical Incident Response (`I-CSIRT`), and tiered `BC/DR` plan aligned with **NCA-ECC** and **NIST CSF**. |
+| **[IoT Security Review](https://github.com/Waffle-7/IoT-Security-Review)** | IoT & AI Security | Systematic review of AI-driven security solutions and defense mechanisms for Internet of Things (IoT) operating systems. |
+| **[Exploit Development Toolkit](https://github.com/Waffle-7/Exploit-Development-Toolkit-)** | Systems Security | Technical demonstrations of stack overflow, heap overflow, and format string vulnerabilities alongside defensive mitigation strategies. |
+| **[Threat Modeling Project](https://github.com/Waffle-7/Threat-Modeling-Project)** | Security Architecture | Structured privacy and security threat analysis applying LINDDUN and STRIDE methodologies. |
 
 ---
 
